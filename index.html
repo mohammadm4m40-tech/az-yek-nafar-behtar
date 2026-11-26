@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="آموزش رایگان پایتون، کامپیوتر، ورد و پاورپوینت از صفر و به زبان ساده">
+  <meta name="robots" content="index, follow">
+  <title>از یک نفر بهتر</title>
+  <style>
+    :root{--navy:#101a3a;--navy2:#172653;--purple:#7357db;--cyan:#55d6e8;--ink:#18213b;--muted:#64708a;--bg:#f5f7fc;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.9}
+    a{text-decoration:none;color:inherit}.container{width:min(1120px,92%);margin:auto}
+    header{background:linear-gradient(120deg,var(--navy),#29205c);color:white;position:relative;overflow:hidden}
+    nav{display:flex;align-items:center;justify-content:space-between;padding:20px 0;gap:20px}
+    .brand{font-weight:800;font-size:1.2rem}.brand span{color:var(--cyan)}
+    .navlinks{display:flex;gap:22px;flex-wrap:wrap;font-size:.92rem;color:#e6e9ff}
+    .navlinks a:hover{color:var(--cyan)}
+    .hero{padding:65px 0 82px;display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:35px}
+    .tag{display:inline-block;background:#ffffff18;border:1px solid #ffffff35;border-radius:30px;padding:5px 14px;color:#b8f5ff;font-size:.85rem}
+    h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.45;margin:18px 0}
+    .hero p{color:#d8def6;max-width:650px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+    .btn{display:inline-block;padding:11px 20px;border-radius:12px;font-weight:700;background:var(--purple);color:white;border:0;cursor:pointer;font-family:inherit}
+    .btn.secondary{background:#ffffff16;border:1px solid #ffffff50}
+    .hero-card{background:#ffffff12;border:1px solid #ffffff2e;border-radius:24px;padding:25px;backdrop-filter:blur(8px)}
+    .hero-card .symbol{font-size:3rem}.hero-card h3{margin:8px 0}.hero-card p{font-size:.92rem}
+    .mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+    .mini{background:#ffffff12;border-radius:12px;padding:12px;text-align:center;font-size:.9rem}
+    section{padding:62px 0}.section-head{text-align:center;margin-bottom:30px}
+    .section-head h2{font-size:1.9rem;margin:0 0 8px}.section-head p{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
+    .card{background:white;border:1px solid #e8ebf4;border-radius:18px;padding:21px;box-shadow:0 8px 25px #18213b08;transition:.2s}
+    .card:hover{transform:translateY(-4px);box-shadow:0 12px 28px #18213b12}
+    .card .emoji{font-size:2rem}.card h3{margin:8px 0}.card p{color:var(--muted);font-size:.9rem;min-height:54px}
+    .card a{color:#5c49c7;font-weight:bold;font-size:.9rem}
+    .featured{background:#eceeff}
+    .lesson-list{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .lesson{background:white;padding:18px;border-radius:14px;border:1px solid #e5e8f4}
+    .lesson small{color:#6d59ce;font-weight:bold}.lesson h3{margin:5px 0}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+    .about-box{background:linear-gradient(140deg,#171f49,#49318c);color:white;border-radius:22px;padding:28px}
+    .about-box p{color:#e0e4ff}
+    .contact{background:var(--navy);color:white}.contact p{color:#d7ddf7}
+    footer{background:#0b122b;color:#c8cee5;padding:20px;text-align:center;font-size:.88rem}
+    .notice{font-size:.85rem;color:var(--muted);text-align:center;margin-top:22px}
+    @media(max-width:850px){.cards{grid-template-columns:repeat(2,1fr)}.hero{grid-template-columns:1fr}.lesson-list{grid-template-columns:1fr 1fr}}
+    @media(max-width:560px){nav{align-items:flex-start;flex-direction:column}.navlinks{gap:12px}.hero{padding:45px 0 55px}.cards,.lesson-list,.about{grid-template-columns:1fr}section{padding:45px 0}}
+  </style>
+</head>
+<body>
+<header id="home">
+  <div class="container">
+    <nav>
+      <a class="brand" href="#home">از یک نفر بهتر</a>
+      <div class="navlinks">
+        <a href="#courses">دوره‌ها</a><a href="#lessons">درس‌ها</a><a href="#about">درباره ما</a><a href="#contact">ارتباط</a>
+      </div>
+    </nav>
+    <div class="hero">
+      <div>
+        <span class="tag">یادگیری ساده، قدم‌به‌قدم و رایگان</span>
+        <h1>مهارت‌های دیجیتال را<br>از صفر یاد بگیر!</h1>
+        <p>اینجا می‌توانی برنامه‌نویسی پایتون، کار با کامپیوتر، Word و PowerPoint را با آموزش‌های ساده و کاربردی شروع کنی.</p>
+        <div class="actions">
+          <a class="btn" href="#courses">مشاهده آموزش‌ها</a>
+          <a class="btn secondary" href="#about">آشنایی با سایت</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="symbol">💻🐍</div>
+        <h3>از اولین قدم تا مهارت‌های کاربردی</h3>
+        <p>درس‌های کوتاه، مثال‌های قابل فهم و تمرین‌هایی برای یادگیری بهتر.</p>
+        <div class="mini-grid">
+          <div class="mini">📘 آموزش ساده</div><div class="mini">🧩 تمرین عملی</div>
+          <div class="mini">🚀 مناسب مبتدی‌ها</div><div class="mini">🌱 یادگیری مرحله‌ای</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="courses">
+  <div class="container">
+    <div class="section-head"><h2>دوره‌های آموزشی</h2><p>موضوع مورد علاقه‌ات را انتخاب کن و یادگیری را شروع کن.</p></div>
+    <div class="cards">
+      <article class="card"><div class="emoji">🐍</div><h3>آموزش پایتون</h3><p>آشنایی با پایتون، متغیرها، شرط‌ها، حلقه‌ها و ساخت پروژه‌های ساده.</p><a href="#lessons">مشاهده درس‌ها ←</a></article>
+      <article class="card"><div class="emoji">🖥️</div><h3>آموزش کامپیوتر</h3><p>مهارت‌های پایه کار با ویندوز، فایل‌ها، پوشه‌ها و اینترنت.</p><a href="#lessons">مشاهده درس‌ها ←</a></article>
+      <article class="card"><div class="emoji">📝</div><h3>آموزش Word</h3><p>تایپ و ویرایش متن، تنظیم صفحه، جدول و آماده‌سازی اسناد.</p><a href="#lessons">مشاهده درس‌ها ←</a></article>
+      <article class="card"><div class="emoji">📊</div><h3>آموزش PowerPoint</h3><p>ساخت اسلاید، انتخاب قالب، افزودن تصویر و ارائه بهتر مطالب.</p><a href="#lessons">مشاهده درس‌ها ←</a></article>
+    </div>
+  </div>
+</section>
+
+<section class="featured" id="lessons">
+  <div class="container">
+    <div class="section-head"><h2>شروع یادگیری</h2><p>چند درس نمونه برای شروع مسیر آموزشی.</p></div>
+    <div class="lesson-list">
+      <article class="lesson"><small>پایتون · درس ۱</small><h3>پایتون چیست؟</h3><p>با زبان برنامه‌نویسی پایتون و کاربردهای آن آشنا شو.</p></article>
+      <article class="lesson"><small>کامپیوتر · درس ۱</small><h3>آشنایی با ویندوز</h3><p>بخش‌های اصلی محیط ویندوز را بشناس.</p></article>
+      <article class="lesson"><small>Word · درس ۱</small><h3>آشنایی با محیط ورد</h3><p>با صفحه اصلی و ابزارهای پرکاربرد Word آشنا شو.</p></article>
+    </div>
+    <p class="notice">این درس‌ها نمونه اولیه هستند؛ می‌توانی مطالب واقعی دوره‌هایت را جایگزین کنی.</p>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container about">
+    <div><div class="section-head" style="text-align:right;margin-bottom:12px"><h2>درباره این سایت</h2></div>
+      <p>«از یک نفر بهتر» یک فضای آموزشی برای کسانی است که می‌خواهند مهارت‌های کامپیوتری و برنامه‌نویسی را از پایه یاد بگیرند. هدف ما ارائه مطالب ساده، منظم و قابل استفاده است.</p>
+      <p>می‌توانی این بخش را با معرفی خودت، هدف آموزشی و راه‌های ارتباطی‌ات تکمیل کنی.</p>
+    </div>
+    <div class="about-box"><h3>یادگیری را از همین امروز شروع کن</h3><p>لازم نیست همه چیز را از ابتدا بدانی. هر مهارت با یک قدم کوچک شروع می‌شود.</p><a class="btn" href="#courses">انتخاب یک دوره</a></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-head"><h2>ارتباط با ما</h2><p>برای پیشنهاد موضوع آموزشی یا پرسیدن سؤال، از راه ارتباطی زیر استفاده کن.</p></div>
+    <p style="text-align:center">کانال آموزش برنامه‌نویسی در روبیکا: <strong dir="ltr">@pytonpypypy</strong></p>
+    <p style="text-align:center">نشانی ایمیل و سایر راه‌های ارتباطی را بعداً در این قسمت اضافه کن.</p>
+  </div>
+</section>
+</main>
+<footer>© از یک نفر بهتر — ساخته‌شده برای یادگیری بهتر</footer>
+</body>
+</html>
